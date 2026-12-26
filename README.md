@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Debmalya Parya, full stack developer"/>
+<img src="./header.svg" width="100%" alt="Debmalya Parya, full stack developer"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=900&color=14A37F&center=true&vCenter=true&width=650&lines=Full+stack+MERN+developer;Java+and+data+structures+enthusiast;Building+real-world+applications" alt="Full stack MERN developer"/>
 
@@ -66,7 +66,6 @@ I’m a B.Tech CSE student at the University of Engineering & Management, Kolkat
 <p>An accommodation listing app.</p>
 <p><code>Node.js, Express, MongoDB, EJS</code></p>
 <details><summary><b>See features</b></summary><ul><li>User authentication</li><li>Dynamic property listings</li></ul></details>
-
 </td>
 </tr>
 </table>
@@ -87,13 +86,11 @@ I’m a B.Tech CSE student at the University of Engineering & Management, Kolkat
 
 </div>
 
-## 📈 GitHub activity
+## 📈 GitHub streak
 
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=debmalyaparya88&theme=tokyonight&hide_border=true" width="70%" alt="GitHub streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=debmalyaparya88&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph"/>
 
 </div>
 
